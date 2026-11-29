@@ -1,3 +1,9 @@
+## [2.0.19](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.18...v2.0.19) (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** update sentry-javascript monorepo to v11.20.0 ([#1535](https://github.com/marcoturi/react-redux-boilerplate/issues/1535)) ([6846632](https://github.com/marcoturi/react-redux-boilerplate/commit/68466326a6eaba28a35fb00a18f96faf22b66271))
+
 ## [2.0.18](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.17...v2.0.18) (2026-11-28)
 
 ### Bug Fixes
