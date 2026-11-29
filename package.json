@@ -44,8 +44,8 @@
   "devDependencies": {
     "@babel/core": "7.29.16",
     "@biomejs/biome": "2.6.9",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@cucumber/cucumber": "13.3.0",
     "@playwright/test": "1.65.1",
     "@rolldown/plugin-babel": "0.2.4",
