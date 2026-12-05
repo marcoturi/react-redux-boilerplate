@@ -291,8 +291,8 @@ importers:
         specifier: 25.0.9
         version: 25.0.9(supports-color@11.0.0)(typescript@7.0.2)
       shadcn:
-        specifier: 4.24.0
-        version: 4.24.0(supports-color@11.0.0)
+        specifier: 4.24.1
+        version: 4.24.1(supports-color@11.0.0)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -1933,8 +1933,8 @@ packages:
     resolution: {integrity: sha512-47KlYa22h8H2SDfxW9oZj/pwa3/L1i53bZvZ2oYo1Zl8P7LxtWYJeMfV4JXduZw77aer4vZmOoYtnBnPFJCAuA==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@shadcn/registry@0.3.0':
-    resolution: {integrity: sha512-FijhshH+UK7XyKzxNxooJfpBFKfug9XO59z5oiyqu7b7MnguP7XJ0nVSR3uIC8LMjyMowANTUGuEcqpa424eEA==}
+  '@shadcn/registry@0.3.1':
+    resolution: {integrity: sha512-qxnhhXyx96qmxOmfyTThT26Cpk9HbHZPwpwKDPKG5NFVXXyTKmr07xNT42UYl2oRQa6eLNIo0978zyjAAY36rw==}
     engines: {node: '>=20.18.1'}
 
   '@simple-libs/child-process-utils@2.0.0':
@@ -4034,8 +4034,8 @@ packages:
   set-cookie-parser@3.2.3:
     resolution: {integrity: sha512-bDO7NdAkLprNt3BNl3LAh0oVnOS5+WspzxOxiboo7vRIyTqj2pvFmNWYEFynSGQgpJ+7yG/9nc/aSG20UDBUpg==}
 
-  shadcn@4.24.0:
-    resolution: {integrity: sha512-NzN1jNzE3pWtUm4OouCihBIldmzNWKLmueObGXg19MNS5c/UoN9jlTFb7mP2D2OgtBrWrP87XDViaydqSjXMRA==}
+  shadcn@4.24.1:
+    resolution: {integrity: sha512-5IRU24q2tnvgbdSq8ETiubSkOUci+HmcnRSWrOa1e1pXeiFdSbYbHNMF6/6/lgJeX6EK5matRuWUSv2LwqIFcA==}
     engines: {node: '>=20.18.1'}
     hasBin: true
 
@@ -6340,7 +6340,7 @@ snapshots:
       '@sentry/browser-utils': 11.23.0
       '@sentry/core': 11.23.0
 
-  '@shadcn/registry@0.3.0(supports-color@11.0.0)':
+  '@shadcn/registry@0.3.1(supports-color@11.0.0)':
     dependencies:
       '@babel/core': 7.29.17(supports-color@11.0.0)
       '@babel/parser': 7.29.17
@@ -8223,7 +8223,7 @@ snapshots:
 
   set-cookie-parser@3.2.3: {}
 
-  shadcn@4.24.0(supports-color@11.0.0):
+  shadcn@4.24.1(supports-color@11.0.0):
     dependencies:
       '@babel/core': 7.29.17(supports-color@11.0.0)
       '@babel/parser': 7.29.17
@@ -8231,7 +8231,7 @@ snapshots:
       '@babel/preset-typescript': 7.29.16(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
       '@dotenvx/dotenvx': 1.75.1
       '@modelcontextprotocol/server': 2.4.0
-      '@shadcn/registry': 0.3.0(supports-color@11.0.0)
+      '@shadcn/registry': 0.3.1(supports-color@11.0.0)
       '@types/validate-npm-package-name': 4.0.2
       browserslist: 4.29.6
       cn: 0.2.6
