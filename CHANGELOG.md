@@ -1,3 +1,9 @@
+## [2.0.26](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.25...v2.0.26) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update dependency radix-ui to v1.8.2 ([#1557](https://github.com/marcoturi/react-redux-boilerplate/issues/1557)) ([e056ddb](https://github.com/marcoturi/react-redux-boilerplate/commit/e056ddb927b0d8ac057d762a98b7374f3544b2a1))
+
 ## [2.0.25](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.24...v2.0.25) (2026-12-05)
 
 ### Bug Fixes
