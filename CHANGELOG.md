@@ -1,3 +1,10 @@
+## [2.0.33](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.32...v2.0.33) (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update dependency lucide-react to v1.91.0 ([#1575](https://github.com/marcoturi/react-redux-boilerplate/issues/1575)) ([3ba1864](https://github.com/marcoturi/react-redux-boilerplate/commit/3ba18640ad97071a9f2211c567136a4de2ffc455))
+* **deps:** update sentry-javascript monorepo to v11.27.0 ([#1574](https://github.com/marcoturi/react-redux-boilerplate/issues/1574)) ([9223ece](https://github.com/marcoturi/react-redux-boilerplate/commit/9223ece6f7f16733f9a097f29af8a8c7f5b83c6a))
+
 ## [2.0.32](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.31...v2.0.32) (2026-12-12)
 
 ### Bug Fixes
