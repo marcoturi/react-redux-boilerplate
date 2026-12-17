@@ -1,3 +1,9 @@
+## [2.0.34](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.33...v2.0.34) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** update dependency react-router to v8.5.5 ([#1581](https://github.com/marcoturi/react-redux-boilerplate/issues/1581)) ([9534f0a](https://github.com/marcoturi/react-redux-boilerplate/commit/9534f0aea0b4ab4f9e5f7a4eb0b3a17933f09596))
+
 ## [2.0.33](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.32...v2.0.33) (2026-12-13)
 
 ### Bug Fixes
