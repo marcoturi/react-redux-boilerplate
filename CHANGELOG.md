@@ -1,3 +1,10 @@
+## [2.0.36](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.35...v2.0.36) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency radix-ui to v1.9.1 ([#1587](https://github.com/marcoturi/react-redux-boilerplate/issues/1587)) ([a2136f6](https://github.com/marcoturi/react-redux-boilerplate/commit/a2136f675b3a3e47b542b599a8cae6a8a913e0b2))
+* **deps:** update sentry-javascript monorepo to v11.28.0 ([#1588](https://github.com/marcoturi/react-redux-boilerplate/issues/1588)) ([d7fd966](https://github.com/marcoturi/react-redux-boilerplate/commit/d7fd966a0cd3b89048da6969ddd866766d81e45e))
+
 ## [2.0.35](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.34...v2.0.35) (2026-12-19)
 
 ### Bug Fixes
