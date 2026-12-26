@@ -1,3 +1,9 @@
+## [2.0.40](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.39...v2.0.40) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency react-redux to v9.3.3 ([#1600](https://github.com/marcoturi/react-redux-boilerplate/issues/1600)) ([bc46cc9](https://github.com/marcoturi/react-redux-boilerplate/commit/bc46cc965db80c24ef8e9e620b14fd9470752302))
+
 ## [2.0.39](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.38...v2.0.39) (2026-12-25)
 
 ### Bug Fixes
