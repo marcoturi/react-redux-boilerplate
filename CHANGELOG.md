@@ -1,3 +1,9 @@
+## [2.0.44](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.43...v2.0.44) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update dependency lucide-react to v1.97.0 ([#1605](https://github.com/marcoturi/react-redux-boilerplate/issues/1605)) ([1843208](https://github.com/marcoturi/react-redux-boilerplate/commit/1843208c8ab597509b1362ecd5f4fbe733679451))
+
 ## [2.0.43](https://github.com/marcoturi/react-redux-boilerplate/compare/v2.0.42...v2.0.43) (2026-12-31)
 
 ### Bug Fixes
